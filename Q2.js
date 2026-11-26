@@ -1,0 +1,8 @@
+let student = {
+    "name": "Priya",
+    "age": 22,
+    "city": "Bangalore"
+};
+
+console.log("Student Name:", student.name);
+console.log("City:", student.city);
